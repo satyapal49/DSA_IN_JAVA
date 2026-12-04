@@ -7,4 +7,5 @@ public class string {
         String s1 = "ram"; // creating a string literal stored in string pool
         String t1 = "ram"; // creating another string literal stored in string pool
         System.out.println(t1 == s1); // what will be the output of this statement? true because both s1 and t1 are referring to the same string literal in the string pool
-}}
+    }
+}
