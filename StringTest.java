@@ -22,7 +22,9 @@ public class StringTest {
         System.out.println(name.toLowerCase()); // converts the string to lowercase
         System.out.println(name.trim()); // removes the leading and trailing spaces from the string
         System.out.println(name.hashCode()); // false because the string is not empty
-        System.out.println(name.)
+        int n = 10;
+        String nStr = String.valueOf(n); // converts the integer to a string
+        System.out.println(nStr); // prints the string representation of the integer
     }
 }
  
