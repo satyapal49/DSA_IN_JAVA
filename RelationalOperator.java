@@ -1,5 +1,7 @@
 public class RelationalOperator {
     public static void main(String[] args) {
+
+        // Relational Operator
         int a = 17;
         int b = 54;
         boolean c = a == b; // false because 17 is not equal to 54
@@ -18,7 +20,7 @@ public class RelationalOperator {
         System.out.println(d);
         System.out.println(e);
         System.out.println(f);
-        
+
         System.out.println('a' + 0); // prints the ASCII value of 'a' which is 97
         System.out.println('b' + 0); // prints the ASCII value of 'b' which is 98
 
